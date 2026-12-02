@@ -140,7 +140,7 @@ Her kahramanın **tek bir pasifi** var. Telefonda akılda tutması kolay olsun d
 **Örnek kartlar:**
 | Kart | Mana | Etki |
 |---|---|---|
-| Siper | 1 | 6 Kalkan |
+| Siperlen | 1 | 6 Kalkan |
 | Kalkan Darbesi | 1 | Mevcut Kalkanın kadar Fiziksel hasar. Kalkan harcanmaz. |
 | Karşılık | 2 | Düşmanın bu turki saldırılarından tamamen blokladığın her biri için, saldırana 5 Fiziksel hasar |
 
@@ -234,9 +234,50 @@ Savunmacı dışındaki kahramanların savunması başta beyaz Siper kartlarınd
 ## 8. Ortak kart havuzu (beyaz)
 
 - Küçük bir ortak havuz var ve ortak kartlar **beyaz** **[Karar]**.
-- Yaklaşık 12 kart **[Öneri]**: 4 güç türünün her birinden zayıf ve genel kartlar, yanında nötr yardımcılar (kart çekme, biraz can).
-- **Kural [Öneri]:** Beyaz bir kart, aynı manaya mal olan kahraman kartından daha zayıf olmalı. Beyaz kartlar destenin boşluklarını doldurur, kahramanın kimliğini taşımaz.
+- Havuzdaki kartların çoğu **işlevsellik** kartı: kart çekme, mana, deste düzenleme, kart saklama, tekrarlama **[Karar]**. Geri kalanı, her güç türünden birer zayıf temel kart **[Öneri]**.
+- Havuzdaki her kart Holy ya da Corrupted yapılarak geliştirilebilir **[Karar]**. Her beyaz kartın bir ana sayısı vardır, böylece Holy/Corrupted her kartta işe yarar **[Öneri]**.
+- **Kural [Öneri]:** Beyaz bir kart, aynı manaya mal olan kahraman kartından daha zayıf olmalı. Beyaz kartlar destenin boşluklarını doldurur ve kombinasyonları birbirine bağlar, ama kahramanın kimliğini taşımaz.
 - **Neden:** Ortak havuz, B yolunun faydasının (başka türe biraz kayabilmek) küçük ve kontrollü halini sağlar. Böylece kahramanın kimliği bozulmaz.
+- "Boşluğa Düşer" yalnızca Void'e özgü değildir, bazı beyaz kartlarda da bulunur.
+
+Aşağıdaki tablolarda **kalın** yazılan sayı, kartın ana sayısıdır. Holy ve Corrupted sütunları yalnızca değişen kısmı gösterir.
+
+### 8.1 İşlevsellik kartları [Öneri]
+
+| Kart | Mana | Normal | Holy | Corrupted |
+|---|---|---|---|---|
+| Hazırlık | 1 | **2** kart çek | 3 kart çek | 4 kart çek + Lanet |
+| Nefes | 0 | Bu tur **+1** mana. Boşluğa Düşer. | +2 mana | +3 mana + Kan |
+| Sakla | 1 | Tur sonunda elinden **1** kartı bir sonraki tura sakla | 2 kart | 3 kart + Kan |
+| Ayıkla | 1 | Elinden **1** kart seç, o savaş boyunca Boşluğa Düşer. 1 kart çek. | 2 kart seç | 3 kart seç + Kışkırtma |
+| Ara | 1 | Çekme destenin en üstündeki **3** karta bak, 1'ini eline al | 5 karta bak | 6 karta bak + Lanet |
+| Geri Çağır | 1 | Atılan kartlardan **1**'ini eline al | 2 kart | 3 kart + Mühür |
+| Yankı | 2 | Bu tur oynadığın sonraki **1** kart (0–1 manalık) bir kez daha etki eder | Sonraki 2 kart | Sonraki 3 kart + Lanet |
+| Hazır Ol | 1 | **4** Kalkan, 1 kart çek | 6 Kalkan | 8 Kalkan + Mühür |
+| İlk Yardım | 1 | **4** can kazan. Boşluğa Düşer. | 6 can | 8 can + Kışkırtma |
+
+Yankı yalnızca 0–1 manalık kartları tekrarlatır. Böylece Kara Delik gibi pahalı kartlar ikiye katlanamaz.
+
+### 8.2 Temel kartlar [Öneri]
+
+Her güç türünden bir zayıf kart. Vuruş ve Siper başlangıç destesinde de var (bkz. §7.5).
+
+| Kart | Tür | Mana | Normal | Holy | Corrupted |
+|---|---|---|---|---|---|
+| Vuruş | Fiziksel | 1 | **6** hasar | 9 hasar | 12 hasar + Kan |
+| Siper | — | 1 | **5** Kalkan | 8 Kalkan | 10 Kalkan + Lanet |
+| Zehirli Diken | Zehir | 1 | **3** Zehir | 5 Zehir | 6 Zehir + Kan |
+| Sarsma | Zihinsel | 1 | 3 hasar, **1** Zayıflık | 2 Zayıflık | 3 Zayıflık + Kışkırtma |
+| Boşluk Kıvılcımı | Void | 2 | **7** hasar. Boşluğa Düşer. | 11 hasar | 14 hasar + Mühür |
+
+### 8.3 Aynı kart, farklı kahraman [Öneri]
+
+Aynı beyaz kart her kahramanda başka bir işe yarar. Bu da kahramanın kimliğini bozmadan build çeşidi yaratır:
+- **Nefes:** Mana kahramanında fazladan gelen mana Birikim'e geçer.
+- **Yankı:** Çok Saldıran'ın ucuz çok vuruşlu kartlarını tekrarlatır. İki kez etki eden Bıçak Yağmuru 6 vuruş ve 6 Zehir demek.
+- **Sakla:** Gölge, Gölgelere Karış'ı doğru tura saklayabilir.
+- **Hazır Ol ve Siper:** Savunmacı'da kalkanın yarısı sonraki tura kaldığı için daha değerli.
+- **Ayıkla:** Corrupted kartların eklediği Lanet kartlarını temizler. Corrupted ağırlıklı oynayan biri için çok değerli.
 
 ## 9. Holy ve Corrupted
 
@@ -248,6 +289,7 @@ Savunmacı dışındaki kahramanların savunması başta beyaz Siper kartlarınd
 - Her kart, beyaz kartlar dahil, Holy ya da Corrupted olabilir **[Öneri]**.
 - Bir kart **ya** Holy **ya** Corrupted olur, ikisi birden olmaz. Seçim o oyun boyunca kalıcıdır **[Öneri]**.
 - **Ana sayı [Öneri]:** Her kartın tek bir ana sayısı vardır ve kart tasarlanırken işaretlenir. Holy ve Corrupted yalnızca bu sayıyı büyütür. Örneğin Zihin Bulandır'da (4 hasar, 2 Zayıflık) ana sayı hasarsa, Holy hali 6 hasar ve 2 Zayıflık olur. Çok vuruşlu kartlarda ana sayı vuruş başına hasardır; vuruş sayısı değişmez.
+- **Ana sayısı 1 olan kartlar [Öneri]:** Holy bu sayıyı 2, Corrupted 3 yapar. Normal kural uygulansaydı (1 × 1,5 yukarı yuvarlanınca 2, 1 × 2 de 2) Holy ile Corrupted aynı sonucu verirdi.
 
 ### 9.2 Nereden gelir [Öneri]
 
@@ -278,6 +320,8 @@ Böylece iyi/kötü seçimi rota seçimine bağlanır. Oyuncu hangi yoldan gidec
 | **Kışkırtma** | Olumsuz | Oynayınca düşmanın saldırıları o savaş boyunca +1 hasar kazanır. Birikir. |
 
 **Tasarım ilkesi [Öneri]:** Bedel, o kahramanı gerçekten acıtmalı. Örneğin Mana kahramanında Mühür, Savunmacı'da Kışkırtma. Böylece Corrupted her zaman doğru seçim olmaz.
+
+**İkinci ilke [Öneri]:** Bedel, kartın kazandırdığını tamamen geri almamalı. Yoksa Corrupted hali Holy halinden kötü olur. Örneğin can kazandıran İlk Yardım'a Kan verilmez. Mana veren Nefes'e de Mühür verilmez, çünkü sonraki tur kaybedilen mana kazancı silerdi. Beyaz kartlar her kahramanda kullanıldığı için bedelleri herhangi bir kahramanı hedef almaz.
 
 ### 9.5 Örnekler
 
