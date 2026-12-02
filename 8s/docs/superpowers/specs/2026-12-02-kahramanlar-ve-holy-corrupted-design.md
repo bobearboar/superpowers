@@ -1,3 +1,5 @@
+> **Bu belgenin yerini aldı:** `2026-12-02-8s-oyun-tasarimi-design.md`. Geçerli olan kararlar oraya taşındı; bu belge yalnızca geçmiş kaydı olarak duruyor.
+
 # 8's — Kahramanlar, Güç Türleri ve Holy/Corrupted Tasarımı
 
 **Tarih:** 2026-12-02
